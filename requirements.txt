@@ -67,5 +67,5 @@ wrapt==1.17.3
 python-multipart
 spotipy==2.25.2
 python-dotenv==1.2.1
-opencv-python-headless
+opencv-python-headless==4.10.0.84
 tensorflow-cpu
