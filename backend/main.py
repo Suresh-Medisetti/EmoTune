@@ -59,8 +59,8 @@ def get_user_by_email(email):
 
 # ====================== MODEL & SPOTIFY SETUP ======================
 try:
-    model = load_model('emotion_model.h5')
-    face_cascade = cv2.CascadeClassifier('haarcascade_frontalface_default.xml')
+    model = load_model('backend/emotion_model.h5')
+    face_cascade = cv2.CascadeClassifier('backend/haarcascade_frontalface_default.xml')
     if face_cascade.empty():
         raise IOError("Could not load haarcascade file.")
     print("✅ Model and face cascade loaded successfully.")
